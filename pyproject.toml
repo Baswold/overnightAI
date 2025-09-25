@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "overnight-think"
+version = "0.1.0"
+description = "Local triple-AI overnight reasoning system"
+authors = [
+  { name = "Overnight AI" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = []
+
+[project.scripts]
+overnight-think = "overnight_think.cli:main"
